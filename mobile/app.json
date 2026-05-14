@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "AI Chat App",
+    "slug": "ai-chat-app",
+    "version": "1.0.0",
+    "scheme": "aichatapp",
+    "userInterfaceStyle": "dark",
+    "web": {
+      "bundler": "metro"
+    },
+    "updates": {
+      "enabled": false
+    }
+  }
+}
